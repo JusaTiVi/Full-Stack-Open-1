@@ -24,9 +24,9 @@ const Statistics = (props) => {
       <StatisticsLine text="good" value={props.good}/>
       <StatisticsLine text="neutral" value={props.neutral}/>
       <StatisticsLine text="bad" value={props.bad}/>
-      <p>all {props.good + props.neutral + props.bad}</p>
-      <p>average {(props.good - props.bad) / (props.good + props.neutral + props.bad)}</p>
-      <p>positive {props.good / (props.good + props.neutral + props.bad) * 100} %</p>
+      <StatisticsLine text="all" value={props.good + props.neutral + props.bad}/>
+      <StatisticsLine text="average" value={(props.good - props.bad) / (props.good + props.neutral + props.bad)}/>
+      <StatisticsLine text="positive" value={props.good / (props.good + props.neutral + props.bad) * 100} />
     </div>
   )
 }
